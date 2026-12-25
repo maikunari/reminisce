@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   // Next 16 writes an AGENTS.md into the repo on build unless told not to.
   agentRules: false,
+  // `next dev` writes upgrade instructions to AGENTS.md under a separate setting.
+  experimental: { agentUpgrade: false },
   partialPrefetching: true,
   turbopack: {
     rules: {
