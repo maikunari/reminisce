@@ -289,7 +289,7 @@ Residual risk is a headless-browser farm rotating IPs: it passes the challenge a
 
 ## Technical choices
 
-- **Next.js 16.4** (the current stable release at build time, October 2026) with the App Router, Cache Components and Turbopack; React 19.3. The home page is fully static; the session page is a partial prerender whose client view reads localStorage after hydration. The API routes are Node route handlers that stream NDJSON.
+- **Next.js 16.5** with the App Router, Cache Components and Turbopack; React 19.3. The home page is fully static; the session page is a partial prerender whose client view reads localStorage after hydration. The API routes are Node route handlers that stream NDJSON.
 - TypeScript strict with `noUncheckedIndexedAccess`; zod 4 for request validation and for generating the tool JSON schemas sent to the model.
 - Tailwind CSS 4 via the Turbopack loader with a small set of theme tokens; `next/font` for self-hosted fonts.
 - Vitest for unit tests, Playwright for end to end.
